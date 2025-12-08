@@ -1,4 +1,4 @@
-# Real-and-Fake-Job-Classification-System
+# NLP-Based Classification of Fraudulent Job Postings
 A Machine Learning project to detect fraudulent job postings using text analytics, feature engineering, and classification algorithms.
 ## 1. Problem Statement
 Online job portals host thousands of job postings every day. Unfortunately, a portion of these postings are fraudulent designed to scam job seekers, collect personal information, or extract money.
