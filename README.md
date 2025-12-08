@@ -7,7 +7,7 @@ The objective of this project is to build a machine learning system that automat
 
 ### Dataset
 Download the full dataset from:
-[https://www.kaggle.com/xxxx/your-dataset](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction)
+[https://www.kaggle.com/datasets/real-or-fake-fake-jobposting-prediction](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction)
 
 ## 2. What This Project Does
 
