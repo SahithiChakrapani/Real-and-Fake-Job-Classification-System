@@ -5,6 +5,10 @@ Online job portals host thousands of job postings every day. Unfortunately, a po
 Identifying fake jobs manually is inefficient and error prone.
 The objective of this project is to build a machine learning system that automatically classifies job postings as real or fake based on their metadata and textual content.
 
+### Dataset
+Download the full dataset from:
+[https://www.kaggle.com/xxxx/your-dataset](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jobposting-prediction)
+
 ## 2. What This Project Does
 
 - Cleans and preprocesses job-posting data
